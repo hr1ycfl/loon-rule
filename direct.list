@@ -8,11 +8,6 @@ DOMAIN-SUFFIX,wzw.pp.ua
 DOMAIN-SUFFIX,homolo.cn
 DOMAIN-SUFFIX,homolo.net
 DOMAIN-SUFFIX,homolo.org
-DOMAIN,access.mypikpak.com,REJECT
-DOMAIN,access.mypikpak.net,REJECT
-DOMAIN,access.pikpak.me,REJECT
-DOMAIN,access.pikpakdrive.com,REJECT
-DOMAIN-KEYWORD,dl-a10b-
 DOMAIN-SUFFIX,qianjiapp.com
 DOMAIN-SUFFIX,xxoojoke.com
 DOMAIN-SUFFIX,litangkj.com
